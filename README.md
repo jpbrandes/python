@@ -1,7 +1,15 @@
 # Python
 A Python repository used to learn the language from the basics to advanced topics.
 
-## Project Structure
+## Run a program
+
+To run a Python program in the terminal, simply enter the following command:
+
+```bash
+python your_file.py
+```
+
+### Project Structure
 
 - `conditional`: A Python folder that teaches conditional flow on Python.
 - `lists`: A Python repo that teaches about lists. 
